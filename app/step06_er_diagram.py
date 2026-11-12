@@ -1,5 +1,5 @@
 """
-12-қадам. Деректер базасының диаграммасын құру.
+6-қадам (6-апта, «Мән-байланыс моделі»). ER-диаграмманы құру.
 
 Кестелердің өрістері мен байланыстары базаның жүйелік каталогынан
 (PRAGMA table_info, PRAGMA foreign_key_list) оқылады да, matplotlib
@@ -21,7 +21,7 @@ except ImportError:
 logging.getLogger("matplotlib.font_manager").setLevel(logging.ERROR)   # қаріп ескертулерін жасыру
 
 print("=" * 64)
-print("12-ҚАДАМ. ДЕРЕКТЕР БАЗАСЫНЫҢ ДИАГРАММАСЫН ҚҰРУ")
+print("6-ҚАДАМ (6-апта). МӘН-БАЙЛАНЫС МОДЕЛІ: ER-ДИАГРАММА")
 print("=" * 64)
 
 # 1. Метадеректерді оқу
@@ -114,4 +114,4 @@ out = BASE_DIR / "er_diagram.png"
 fig.savefig(out, dpi=300, facecolor="white")
 plt.close(fig)
 print(f"\nДиаграмма сақталды: {out.name}")
-print("12-қадам аяқталды.")
+print("6-қадам аяқталды.")

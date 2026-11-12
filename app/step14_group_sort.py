@@ -1,5 +1,5 @@
 """
-7-қадам. Жолдарды сұрыптау (ORDER BY) және топтау (GROUP BY, HAVING).
+14-қадам. Жолдарды сұрыптау (ORDER BY) және топтау (GROUP BY, HAVING).
 
 Агрегаттық функциялар: COUNT, SUM, AVG, MIN, MAX.
 Қазақ әліпбиі бойынша дұрыс сұрыптау үшін KAZAKH салыстыру ережесі қолданылады.
@@ -7,7 +7,7 @@
 from database import connect, print_rows
 
 print("=" * 64)
-print("7-ҚАДАМ. СҰРЫПТАУ ЖӘНЕ ТОПТАУ")
+print("14-ҚАДАМ. СҰРЫПТАУ ЖӘНЕ ТОПТАУ")
 print("=" * 64)
 
 conn = connect()
@@ -45,4 +45,4 @@ print_rows(cur.execute(
         GROUP BY type_id
        HAVING COUNT(*) > 5"""), "HAVING COUNT(*) > 5")
 conn.close()
-print("\n7-қадам аяқталды.")
+print("\n14-қадам аяқталды.")

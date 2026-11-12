@@ -1,5 +1,5 @@
 """
-3-қадам. Кестелерге деректерді енгізу (INSERT).
+10-қадам. Кестелерге деректерді енгізу (INSERT).
 
 execute() бір жазбаны, executemany() бірнеше жазбаны енгізеді. Мәндер SQL
 мәтініне тікелей жазылмайды, «?» параметрлері арқылы беріледі.
@@ -11,7 +11,7 @@ import seed_data
 from database import DB_PATH, table_counts
 
 print("=" * 64)
-print("3-ҚАДАМ. ДЕРЕКТЕРДІ ЕНГІЗУ")
+print("10-ҚАДАМ. ДЕРЕКТЕРДІ ЕНГІЗУ")
 print("=" * 64)
 
 conn = sqlite3.connect(DB_PATH)
@@ -20,7 +20,7 @@ cursor = conn.cursor()
 
 if cursor.execute("SELECT COUNT(*) FROM documents").fetchone()[0] > 0:
     conn.close()
-    raise SystemExit("Деректер бұрын енгізілген. Алдымен step02_create_tables.py іске қосыңыз.")
+    raise SystemExit("Деректер бұрын енгізілген. Алдымен step09_ddl.py іске қосыңыз.")
 
 # 1. Бір жазбаны execute() арқылы енгізу
 cursor.execute("INSERT INTO departments (id, name, short_name) VALUES (?, ?, ?)",
@@ -85,4 +85,4 @@ for name, count in table_counts(conn):
     total += count
 print(f"  {'БАРЛЫҒЫ':<18}{total:>5}")
 conn.close()
-print("\n3-қадам аяқталды.")
+print("\n10-қадам аяқталды.")

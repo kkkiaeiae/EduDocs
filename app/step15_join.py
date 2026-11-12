@@ -1,5 +1,5 @@
 """
-8-қадам. Бірнеше кестеден іріктеу (JOIN).
+15-қадам. Бірнеше кестеден іріктеу (JOIN).
 
 INNER JOIN тек сәйкес жолдарды, LEFT JOIN сол жақ кестенің барлық жолдарын
 қайтарады. «Көпке-көп» байланыс document_students кестесі арқылы оқылады.
@@ -7,7 +7,7 @@ INNER JOIN тек сәйкес жолдарды, LEFT JOIN сол жақ кес�
 from database import connect, print_rows
 
 print("=" * 64)
-print("8-ҚАДАМ. БІРНЕШЕ КЕСТЕДЕН ІРІКТЕУ")
+print("15-ҚАДАМ. БІРНЕШЕ КЕСТЕДЕН ІРІКТЕУ")
 print("=" * 64)
 
 conn = connect()
@@ -45,4 +45,4 @@ print_rows(cur.execute(
         WHERE s.group_name IN ('ЖИТ-26-1', 'АЖ-25-1')
         GROUP BY s.id ORDER BY құжат_саны"""), "LEFT JOIN: білім алушылар және құжаттар саны")
 conn.close()
-print("\n8-қадам аяқталды.")
+print("\n15-қадам аяқталды.")

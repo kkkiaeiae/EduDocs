@@ -1,5 +1,5 @@
 """
-11-қадам. Транзакциялар (COMMIT, ROLLBACK) және индекстер.
+18-қадам. Транзакциялар (COMMIT, ROLLBACK) және индекстер.
 
 Транзакция — бірге орындалатын әрекеттер тобы: не бәрі сақталады,
 не ештеңе сақталмайды. Индекс іздеуді жылдамдатады.
@@ -9,7 +9,7 @@ import sqlite3
 from database import DB_PATH
 
 print("=" * 64)
-print("11-ҚАДАМ. ТРАНЗАКЦИЯЛАР ЖӘНЕ ИНДЕКСТЕР")
+print("18-ҚАДАМ. ТРАНЗАКЦИЯЛАР ЖӘНЕ ИНДЕКСТЕР")
 print("=" * 64)
 
 # isolation_level=None: транзакцияны BEGIN командасымен өзіміз бастаймыз
@@ -56,4 +56,4 @@ cur.execute("CREATE INDEX idx_documents_date ON documents(doc_date)")
 conn.close()
 
 
-print("\n11-қадам аяқталды.")
+print("\n18-қадам аяқталды.")
