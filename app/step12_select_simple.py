@@ -1,5 +1,5 @@
 """
-5-қадам. Бір кестеден қарапайым іріктеулер (SELECT).
+12-қадам. Бір кестеден қарапайым іріктеулер (SELECT).
 
 Барлық өрістерді немесе тек керекті өрістерді алу, өріске басқа атау беру
 (AS), қайталанбайтын мәндер (DISTINCT), жолдар санын шектеу (LIMIT).
@@ -7,7 +7,7 @@
 from database import connect, print_rows
 
 print("=" * 64)
-print("5-ҚАДАМ. БІР КЕСТЕДЕН ҚАРАПАЙЫМ ІРІКТЕУЛЕР")
+print("12-ҚАДАМ. БІР КЕСТЕДЕН ҚАРАПАЙЫМ ІРІКТЕУЛЕР")
 print("=" * 64)
 
 conn = connect()
@@ -35,4 +35,4 @@ print_rows(cur.execute(
 cur.execute("SELECT COUNT(*) FROM students")
 print("\nfetchone(): білім алушылар саны =", cur.fetchone()[0])
 conn.close()
-print("5-қадам аяқталды.")
+print("12-қадам аяқталды.")

@@ -1,12 +1,12 @@
 """
-9-қадам. Кірістірілген сұратымдар және UNION.
+16-қадам. Кірістірілген сұратымдар және UNION.
 
 Бір SELECT сұратымының нәтижесі екінші сұратымның ішінде қолданылады.
 """
 from database import connect, print_rows
 
 print("=" * 64)
-print("9-ҚАДАМ. КІРІСТІРІЛГЕН СҰРАТЫМДАР ЖӘНЕ UNION")
+print("16-ҚАДАМ. КІРІСТІРІЛГЕН СҰРАТЫМДАР ЖӘНЕ UNION")
 print("=" * 64)
 
 conn = connect()
@@ -44,4 +44,4 @@ print_rows(cur.execute(
        SELECT full_name, 'білім алушы' FROM students WHERE course = 3
        ORDER BY рөлі, аты_жөні"""), "UNION: ЖИТ қызметкерлері және 3-курс білім алушылары")
 conn.close()
-print("\n9-қадам аяқталды.")
+print("\n16-қадам аяқталды.")

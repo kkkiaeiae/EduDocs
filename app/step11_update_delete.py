@@ -1,5 +1,5 @@
 """
-4-қадам. Деректерді өзгерту (UPDATE) және жою (DELETE).
+11-қадам. Деректерді өзгерту (UPDATE) және жою (DELETE).
 
 Жаңа құжат тіркеліп, мәртебесі өзгертіледі, содан кейін жойылады.
 Сыртқы кілттердің CASCADE және RESTRICT ережелері мен триггердің
@@ -10,7 +10,7 @@ import sqlite3
 from database import DB_PATH, print_rows
 
 print("=" * 64)
-print("4-ҚАДАМ. ДЕРЕКТЕРДІ ӨЗГЕРТУ ЖӘНЕ ЖОЮ")
+print("11-ҚАДАМ. ДЕРЕКТЕРДІ ӨЗГЕРТУ ЖӘНЕ ЖОЮ")
 print("=" * 64)
 
 conn = sqlite3.connect(DB_PATH)
@@ -74,4 +74,4 @@ conn.rollback()
 
 print("\nҚұжаттар саны:", cur.execute("SELECT COUNT(*) FROM documents").fetchone()[0])
 conn.close()
-print("4-қадам аяқталды.")
+print("11-қадам аяқталды.")

@@ -1,5 +1,5 @@
 """
-6-қадам. Деректерді сүзгілеу (WHERE).
+13-қадам. Деректерді сүзгілеу (WHERE).
 
 Салыстыру операторлары, AND / OR, LIKE, BETWEEN, IN және IS NULL.
 Қазақ тіліндегі мәтінді іздеу мәселесі де көрсетіледі.
@@ -7,7 +7,7 @@
 from database import connect, print_rows
 
 print("=" * 64)
-print("6-ҚАДАМ. ДЕРЕКТЕРДІ СҮЗГІЛЕУ")
+print("13-ҚАДАМ. ДЕРЕКТЕРДІ СҮЗГІЛЕУ")
 print("=" * 64)
 
 conn = connect()
@@ -47,4 +47,4 @@ n2 = cur.execute("SELECT COUNT(*) FROM documents "
 print(f"  title LIKE '%СИЛЛАБУС%'                  → {n1} құжат")
 print(f"  kz_lower(title) LIKE kz_lower('%СИЛЛАБУС%') → {n2} құжат")
 conn.close()
-print("\n6-қадам аяқталды.")
+print("\n13-қадам аяқталды.")
